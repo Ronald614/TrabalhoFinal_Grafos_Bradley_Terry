@@ -9,3 +9,6 @@
 
 # Outros que não quer versionar
 .env
+.venv/
+.env
+
