@@ -1,0 +1,11 @@
+# Ignorar virtualenv
+.venv/
+
+# Ignorar arquivos temporários de Jupyter
+*.ipynb_checkpoints
+
+# Ignorar arquivos do sistema
+.DS_Store
+
+# Outros que não quer versionar
+.env
